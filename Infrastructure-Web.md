@@ -8,9 +8,25 @@ Nginx est réputé pour ses performances et sa faible consommation mémoire. Cel
    `sudo docker run --name=nginx -d -p 80:80 -p 443:443 -v /home/filippsh/siteWeb:/usr/share/nginx/html:rw nginx`
 
    **Mise en place des dossiers**
-   Création des dossiers dans notre VPS : répertoire **sites** qui contiendra des sous-répertoires 
+   Création des dossiers dans notre VPS : répertoire **sites** qui contiendra des sous-répertoires dans lesquels nous stockons les fichiers .html des sites. 
 * **sites**
 
 * * **www** 
 * * **b2b** 
 * * **intranet**
+
+   **Configuration du NGINX**
+1. Rentrer dans l'image : `sudo docker exec -it nginx bash`
+2. Configuration du site statique : 
+   `server {
+listen 80;
+
+root /usr/share/nginx/html/www;
+index index.html index.htm;
+
+server_name www.wt6.ephec-ti.be;
+
+location / {
+try_files $uri $uri/ =404;
+}
+} `
