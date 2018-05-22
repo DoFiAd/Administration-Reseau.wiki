@@ -8,4 +8,7 @@ Nginx est réputé pour ses performances et sa faible consommation mémoire. Cel
    `sudo docker run --name=nginx -d -p 80:80 -p 443:443 -v /home/filippsh/siteWeb:/usr/share/nginx/html:rw nginx`
 
    **Mise en place des dossiers**
-   Création des dossiers dans notre VPS : répertoire **sites** qui contiendra des sous-répertoires *  **www** * **b2b** * **intranet**
+   Création des dossiers dans notre VPS : répertoire **sites** qui contiendra des sous-répertoires 
+*  **www** 
+* **b2b** 
+* **intranet**
