@@ -10,6 +10,6 @@ Nginx est réputé pour ses performances et sa faible consommation mémoire. Cel
    **Mise en place des dossiers**
    Création des dossiers dans notre VPS : répertoire **sites** qui contiendra des sous-répertoires 
 * sites
-* * **www** 
-* * **b2b** 
-* * **intranet**
+ * **www** 
+ * **b2b** 
+ * **intranet**
