@@ -5,7 +5,7 @@ Nous utiliserons pour se faire les vps mis à notre disposition. Les différente
 Leurs infrastructure réseau se faisant vieillissante, l'entreprise souhaite la remplacer en la délocalisant chez un consultant informatique. 
 
 **Cahier des charges** :
-Proposer une architecture permettant la mise en place de ces trois services Web ([www.wt4.ephec-ti.be](www.wt4.ephec-ti.be), [b2b.wt4.ephec-ti.be](b2b.wt4.ephec-ti.be) et [intranet.wt4.ephec-ti.be](intranet.wt4.ephec-ti.be))
+Proposer une architecture permettant la mise en place de ces trois services Web (www.wt4.ephec-ti.be, b2b.wt4.ephec-ti.be et intranet.wt4.ephec-ti.be)
 1. Le premier sera le site dit "vitrine" dans lequel l'entreprise pourra présenter les articles qu'elle confectionne.
 1. Le second sera un site dynamique en relation avec une base de donnée. Celui-ci sera destiné aux revendeurs désireux de passer commande chez Woody Toys.
 1. Pour finir, l'entreprise souhaiterait la création d'un intranet qui s'adresserait aux employés. Ceux-ci doivent pouvoir avoir accès à internet. 
