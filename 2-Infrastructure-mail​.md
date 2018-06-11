@@ -4,18 +4,18 @@
 `docker pull tvial/docker-mailserver:latest`
 
 ## 2.2 On télécharge les composants pour faire fonctionner le mail
-`sudo curl -o setup.sh https://raw.githubusercontent.com/tomav/docker-mailserver/master/setup.sh; sudo chmod a+x ./setup.sh
-sudo curl -o docker-compose.yml https://raw.githubusercontent.com/tomav/docker-mailserver/master/docker-compose.yml.dist
-sudo curl -o .env https://raw.githubusercontent.com/tomav/docker-mailserver/master/.env.dist`
+`sudo curl -o setup.sh https://raw.githubusercontent.com/tomav/docker-mailserver/master/setup.sh; sudo chmod a+x ./setup.sh`
+`sudo curl -o docker-compose.yml https://raw.githubusercontent.com/tomav/docker-mailserver/master/docker-compose.yml.dist`
+`sudo curl -o .env https://raw.githubusercontent.com/tomav/docker-mailserver/master/.env.dist`
 
 ## 2.3 On active le SpamAssassin (antispam), Clamav (l'antivirus), Postgrey(filtre par liste grise) et Fail2ban(bannissement d'adresse mail) dans le fichier .env et docker-compose.yml
 `environment:
-   ENABLE_SPAMASSASSIN=1
-environment:
-   ENABLE_CLAMAV=1 
-environment:
-   ENABLE_POSTGREY=1
-environment:
+   ENABLE_SPAMASSASSIN=1`
+`environment:
+   ENABLE_CLAMAV=1 `
+`environment:
+   ENABLE_POSTGREY=1`
+`environment:
    ENABLE_FAIL2BAN=1`
 
 ## 2.4 On génère un fichier de config fail2ban-jail.conf
@@ -38,10 +38,10 @@ environment:
 
 ## 2.10 Ajout du mail
 `sudo ./setupsh email add contact@wt4.ephec-ti.be
- Le mot de passe qu'on désire
- sudo ./setupsh email add b2b@wt4.ephec-ti.be
- Le mot de passe qu'on désire
- sudo ./setupsh email add fred.dubois@wt4.ephec-ti.be
+ Le mot de passe qu'on désire`
+ `sudo ./setupsh email add b2b@wt4.ephec-ti.be
+ Le mot de passe qu'on désire`
+ `sudo ./setupsh email add fred.dubois@wt4.ephec-ti.be
  Le mot de passe qu'on désire `
 
 ## 2.11 Création d'une clé dkim qui permet d'ajouter une signature à l'en-tête
