@@ -10,16 +10,16 @@ sudo curl -o .env https://raw.githubusercontent.com/tomav/docker-mailserver/mast
 
 ## 2.3 On active le SpamAssassin (antispam), Clamav (l'antivirus), Postgrey(filtre par liste grise) et Fail2ban(bannissement d'adresse mail) dans le fichier .env et docker-compose.yml
 `
-environment:
+environment
    ENABLE_SPAMASSASSIN=1
 
-environment:
+environment
    ENABLE_CLAMAV=1 
 
-environment:
+environment
    ENABLE_POSTGREY=1
 
-environment:
+environment
    ENABLE_FAIL2BAN=1`
 
 ## 2.4 On génère un fichier de config fail2ban-jail.conf
@@ -28,7 +28,7 @@ environment:
 `environement: 
   -ENABLE_FETCHMAIL=1`
 
-##2.6 Générer le fichier de config fetchmail.cf et le placer dans le dossier mail
+## 2.6 Générer le fichier de config fetchmail.cf et le placer dans le dossier mail
 
 
 ## 2.7 On installe Docker-comopose avec la commande suivante
