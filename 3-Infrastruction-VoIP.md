@@ -11,11 +11,7 @@
 
 ## 3.4 Modifier le fichier /etc/asterisk/rtp.conf
 
-***
  `rtpstart=16384`
-
-***
-
  `rtpend=16394`
 
 ## 3.5 On démarre le asterisk
