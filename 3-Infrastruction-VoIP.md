@@ -18,7 +18,7 @@
  * `/etc/init.d/asterisk start`
 
 ## 3.6 On modifie user.conf
-`[general]
+#####`[general]
 fullname = New User
 userbase = 6000
 hasvoicemail = yes
