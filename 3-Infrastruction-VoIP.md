@@ -87,3 +87,8 @@ fullname = Fred Dubois          ; Nom complet de l'utilisateur (ce qui s'affiche
 username = FDubois                      ; Nom d'utilisateur
 
 secret=secret                   ; Mot de passe
+
+## 3.7 De la même manière on modifie les fichiers suivants
+
+* extensions.conf
+* voicemail.conf
