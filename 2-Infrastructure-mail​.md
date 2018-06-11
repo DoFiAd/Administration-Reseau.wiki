@@ -11,16 +11,16 @@ sudo curl -o .env https://raw.githubusercontent.com/tomav/docker-mailserver/mast
 ## 2.3 On active le SpamAssassin (antispam), Clamav (l'antivirus), Postgrey(filtre par liste grise) et Fail2ban(bannissement d'adresse mail) dans le fichier .env et docker-compose.yml
 `
 environment:
-  - ENABLE_SPAMASSASSIN=1
+   ENABLE_SPAMASSASSIN=1
 
 environment:
-  - ENABLE_CLAMAV=1 
+   ENABLE_CLAMAV=1 
 
 environment:
-  - ENABLE_POSTGREY=1
+   ENABLE_POSTGREY=1
 
 environment:
-  - ENABLE_FAIL2BAN=1
+   ENABLE_FAIL2BAN=1
 `
 
 ## 2.4 On génère un fichier de config fail2ban-jail.conf
