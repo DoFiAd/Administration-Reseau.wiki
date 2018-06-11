@@ -20,8 +20,7 @@ environment:
    ENABLE_POSTGREY=1
 
 environment:
-   ENABLE_FAIL2BAN=1
-`
+   ENABLE_FAIL2BAN=1`
 
 ## 2.4 On génère un fichier de config fail2ban-jail.conf
 
