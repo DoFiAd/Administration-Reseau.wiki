@@ -18,7 +18,7 @@
  * `/etc/init.d/asterisk start`
 
 ## 3.6 On modifie user.conf
-[general]
+* `[general]
 fullname = New User
 userbase = 6000
 hasvoicemail = yes
@@ -52,3 +52,4 @@ context = work                  ; Contexte (exploité par le fichier extensions.
 fullname = Fred Dubois          ; Nom complet de l'utilisateur (ce qui s'affichera sur le téléphone)
 username = FDubois                      ; Nom d'utilisateur
 secret=secret                   ; Mot de passe
+`
