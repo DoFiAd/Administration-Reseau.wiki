@@ -21,13 +21,18 @@
 * `
 [general]
 
-
 fullname = New User
+
 userbase = 6000
+
 hasvoicemail = yes
+
 vmsecret = 1234
+
 hassip = yes
+
 hasiax = yes
+
 hasmanager = no
 callwaiting = yes
 threewaycalling = yes
