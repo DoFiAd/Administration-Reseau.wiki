@@ -18,7 +18,7 @@
  * `/etc/init.d/asterisk start`
 
 ## 3.6 On modifie user.conf
-*  `
+
 
 [general]
 
@@ -87,4 +87,3 @@ fullname = Fred Dubois          ; Nom complet de l'utilisateur (ce qui s'affiche
 username = FDubois                      ; Nom d'utilisateur
 
 secret=secret                   ; Mot de passe
-`
